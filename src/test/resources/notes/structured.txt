@@ -1,0 +1,14 @@
+# Java OOP basics
+
+Class: a blueprint that describes the fields and methods of objects
+Object: an instance of a class created at runtime
+Encapsulation: hiding an object's fields behind methods that control access
+Inheritance - a class reusing and extending the members of another class
+Polymorphism - one interface used for many different underlying forms
+Abstraction — exposing only essential behaviour and hiding the details
+- Interface: a contract listing methods that a class promises to implement
+- Constructor: a special method that runs when an object is created
+* Method overloading: several methods with the same name but different parameters
+* Method overriding: a subclass replacing a method inherited from its parent
+1. Static member: a field or method that belongs to the class rather than to any object
+2. Access modifier: a keyword such as public or private that controls visibility
