@@ -4,6 +4,7 @@ Paste your study notes, get a quiz. No AI: the structure you already write in yo
 (`Term: definition` lines, bullets, **bold** key words) is the question bank.
 
 Stack: Spring Boot 4 (Java 17) + MySQL + React. Full design: [docs/designs/note2quiz.md](docs/designs/note2quiz.md).
+Who builds what: [docs/TEAM_PLAN.md](docs/TEAM_PLAN.md).
 
 ## Status
 
